@@ -1,0 +1,11 @@
+.env
+__pycache__/
+sample_docs/
+.DS_Store
+.venv/
+ragproject/Lib/
+ragproject/Scripts/
+ragproject/Include
+ragproject/pyvenv.cfg
+ragproject/etc/
+ragproject/share/
